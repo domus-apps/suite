@@ -1,17 +1,17 @@
 {
   "bundleFetches": {
-    "oriel": 159,
-    "transom": 159,
-    "pharos": 159,
-    "coffer": 159,
-    "atrium": 159,
-    "jamb": 159,
-    "keystone": 154,
-    "louver": 150,
-    "shutter": 146,
-    "sill": 143,
-    "lantern": 125,
-    "scupper": 122
+    "oriel": 160,
+    "transom": 160,
+    "pharos": 160,
+    "coffer": 160,
+    "atrium": 160,
+    "jamb": 160,
+    "keystone": 155,
+    "louver": 151,
+    "shutter": 147,
+    "sill": 144,
+    "lantern": 126,
+    "scupper": 123
   },
-  "retiredBundleDownloads": 99
+  "retiredBundleDownloads": 101
 }
